@@ -1,0 +1,27 @@
+# Virtual environments
+.venv/
+.venv*/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# IDE / OS
+.DS_Store
+.vscode/
+*.code-workspace
+
+# Logs
+logs/
+
+# Data and generated artifacts
+data/sleep_log.csv
+data/memory_bank.json
+sample_output/weekly_trend.png
+sample_output/weekly_trend.txt
+sample_output/summary_example.txt
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
